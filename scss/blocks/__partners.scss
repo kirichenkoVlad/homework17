@@ -1,0 +1,69 @@
+.partners {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 30px;
+  padding-top: 100px;
+  &__title {
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 100%;
+    margin: 0;
+  }
+  &__list {
+    display: grid;
+    border-radius: 30px;
+    height: 372px;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: #f3f3f3;
+    overflow: hidden;
+    &__item {
+      font-size: 24px;
+      line-height: 100%;
+      font-weight: 400;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+    }
+  }
+  &__item-yellow {
+    background-color: #ffe71180;
+  }
+  &__item-blue {
+    background-color: #1a7df0;
+    color: #ffffff;
+  }
+  &__item-halfYellow {
+    background-color: rgba(255, 231, 17, 0.5);
+  }
+  &__item-halfBlue {
+    background-color: rgba(26, 125, 240, 0.5);
+
+    color: #ffffff;
+  }
+  &__buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    button {
+      border-radius: 100px;
+      width: 275px;
+      height: 47px;
+      border: 1px solid;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 150%;
+      &:hover {
+        border-color: #1a7df0;
+        color: #1a7df0;
+      }
+    }
+  }
+}

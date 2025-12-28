@@ -1,0 +1,93 @@
+.footer{
+    padding-top: 60px;
+    display: flex;
+    gap: 88px;
+    padding-bottom: 85px;
+    &__left{
+        display: flex;
+        flex-direction: column;
+        width: 369px;
+    }
+    &__logo{
+        width: 128px;
+        height: 70px;
+        padding-bottom: 40px;
+    }
+    &__copyright{
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 150%;
+        color: #333333;
+    }
+    &__content{
+        display: flex;
+        gap: 163px;
+        width: 983px;
+        ul:nth-of-type(1){
+            width: 123px;
+        }
+        ul:nth-of-type(2){
+            width: 268px;
+        }
+        ul:nth-of-type(3){
+            width: 260px;
+        }
+    }
+    &__list{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__item{
+        list-style: none;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 150%;
+        margin-left: 0;
+    padding-left: 0;
+        a{
+            text-decoration: none;
+            color: #333333;
+        }
+        :hover{
+            color: #1A7DF0;
+        }
+    }
+    &__credits{
+        display: flex;
+        width: 983px;
+        div:nth-of-type(1){
+            width: 127px;}
+        div:nth-of-type(2){
+            width: 149px;
+            padding-left: 166px;
+            padding-right: 273px;
+        }
+        div:nth-of-type(3){
+            width: 208px;}
+    }
+    &__site-info{
+        display: flex;
+
+        gap: 10px;
+        padding-top: 30px;
+        &-title{
+            margin: 0;
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 150%;
+            color: #33333380;
+        }
+    &-name{
+        a{
+        color: #333333;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 150%;
+        }
+    }
+    }
+}
